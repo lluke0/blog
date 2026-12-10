@@ -118,7 +118,7 @@ LLM들이 앱을 조작하는 능력(이하 mobile-use라 부름)은 점점 좋�
 
 다섯 미션 모두 retriever가 가장 빨랐습니다. 다섯 번 사이의 편차도 작았습니다(m1은 61 ~ 80초, m4는 129 ~ 161초).
 
-비용은 Maestro MCP와 거의 같았습니다. API 단가로 환산하면 런당 retriever $1.54, Maestro MCP $1.55입니다. 같은 비용으로 1.6배 빨리 끝난 셈이죠.
+비용은 Maestro MCP와 거의 같았습니다. API 단가로 환산하면 런당 retriever $1.54, Maestro MCP $1.55입니다. 같은 비용으로 1.6배 빨리 끝난 셈입니다.
 
 ### ARTEMIS가 실패한 7건
 
